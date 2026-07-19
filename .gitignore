@@ -127,7 +127,9 @@ dmypy.json
 Data Preprocessing, Cleaning & Transformation/Stack Overflow survey analysis/data/survey_results_schema.csv
 Data Preprocessing, Cleaning & Transformation/Stack Overflow survey analysis/data/survey_results_public.csv
 
-**.DS_Store**# pixi environments
+**.DS_Store**
+
+# pixi environments
 .pixi/*
 !.pixi/config.toml
 pixi.lock

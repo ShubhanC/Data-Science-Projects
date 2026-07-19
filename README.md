@@ -5,11 +5,11 @@
 - This is a compiled list of different project topics for learning purposes
 - The main purpose of this list is to get hands-on experience on different topics.
 
-| Sr. No. | Project | Resource link | Completed | Repo Link |
+| Sr. No. | Project | Resource link | Completed | Link |
 | ------- | ------- | ------------- | --------- | --------- |
 | | **BASIC** | | | |
 | 1 | Sentiment Analysis | <ol><li> [Amazon reviews dataset](https://www.kaggle.com/anshulrai/cudnnlstm-implementation-93-7-accuracy) </li><li>[Amazon reviews dataset](https://www.kaggle.com/muonneutrino/sentiment-analysis-with-amazon-reviews)</li><li>[Twitter Sentiment analysis - Medium](https://towardsdatascience.com/creating-the-twitter-sentiment-analysis-program-in-python-with-naive-bayes-classification-672e5589a7ed)</li><li>[Twitter Sentiment analysis - analytics vidhya](https://www.analyticsvidhya.com/blog/2018/07/hands-on-sentiment-analysis-dataset-python/)</li></ol> | <ol><li>[ ]</li><li>[ ]</li><li>[ ]</li><li>[ ]</li></ol> | - |
-| 2 | Fake News detection | [Detecting Fake News](https://data-flair.training/blogs/advanced-python-project-detecting-fake-news/) | [x] | [Repo](https://github.com/ShubhanC/Fake-News-Detector) |
+| 2 | Fake News detection | [Detecting Fake News](https://data-flair.training/blogs/advanced-python-project-detecting-fake-news/) | [x] | [Repo](https://github.com/ShubhanC/Fake-News-Detector)<br>[Website](https://fake-news-detector-sc.vercel.app/) |
 | 3 | Detecting Parkinsons's Disease | <ol><li>[Disease detection using XGBoost](https://data-flair.training/blogs/python-machine-learning-project-detecting-parkinson-disease/)</li><li>[pyimagesearch - Detecting Parkinsons's Disease](https://www.pyimagesearch.com/2019/04/29/detecting-parkinsons-disease-with-opencv-computer-vision-and-the-spiral-wave-test/)</li> | <ol><li>[ ]</li><li>[ ]</li></ol> | - |
 | 4 | Color Detection | [OpenCV Project](https://data-flair.training/blogs/project-in-python-colour-detection/) | [ ] | - |
 | 5 | Iris Data Set - Predict the class of the flower | [many - analytics vidhya](https://repl.it/@LakshayArora1/Iris-Dataset-Logistic-Regression) | [ ] | - |
